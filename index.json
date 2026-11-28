@@ -1,0 +1,29 @@
+{
+  "name": "Animator_parameters",
+  "id": "com.mi-0698.animator_parameters",
+  "url": "https://mi-0698.github.io/animator_parameters/index.json",
+  "author": "mi00",
+  "packages": {
+    "com.mi-0698.animator_parameters": {
+      "versions": {
+        "1.0.0": {
+          "name": "com.mi-0698.animator_parameters",
+          "version": "1.0.0",
+          "displayName": "Animator_parameters",
+          "description": "",
+          "unity": "2022.3",
+          "license": "MIT",
+          "author": {
+            "name": "mi00",
+            "url": "https://github.com/mi-0698"
+          },
+          "keywords": [],
+          "dependencies": {},
+          "vpmDependencies": {},
+          "url": "https://github.com/mi-0698/animator_parameters/releases/download/v1.0.0/com.mi-0698.animator_parameters-1.0.0.zip",
+          "zipSHA256": "4a8da6d498161d3f200b8f9da2ccfb4fb6459204e07786084bbda51cd2bd8bec"
+        }
+      }
+    }
+  }
+}
