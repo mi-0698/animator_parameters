@@ -1,6 +1,6 @@
 # Animator_parameters
 
-Unity / VRChat tool package.
+AnimatorParameterとExParameterを比較し、名称間違いや追加し忘れなどを減らします。
 
 ## Package Info
 - **Package Name**: `com.mi-0698.animator_parameters`
